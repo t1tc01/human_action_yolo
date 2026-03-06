@@ -1,0 +1,40 @@
+# Training outputs
+work_dirs/
+runs/
+
+# Dataset
+data/images/
+data/labels/
+data/data.yaml
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+*.torchscript
+
+# Output videos
+output_*.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
